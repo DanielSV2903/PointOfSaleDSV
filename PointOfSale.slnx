@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="PointOfSale.csproj" />
+  <Project Path="ClassLibrary1/Pos.Business.csproj" Id="f767255a-781b-4905-b84b-b3b6b46f8418" />
+  <Project Path="Pos.Controllers/Pos.Controllers.csproj" Id="97e89abf-4ba3-46f5-8c12-0bd38e1852fe" />
+  <Project Path="Pos.Data/Pos.Data.csproj" Id="34dfa44e-f7d8-4003-a7cf-ca546607a3cf" />
+  <Project Path="Pos.Domain/Pos.Domain.csproj" Id="c9e6f606-7537-4c28-907c-624ecfaaf7fb" />
+  <Project Path="Pos.Tests/Pos.Tests.csproj" Id="a8bbad68-a8a3-4ab4-ab3a-90c46ab5b741" />
 </Solution>

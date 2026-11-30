@@ -7,16 +7,27 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Authentication.Negotiate" Version="10.0.14" />
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
+    <Compile Remove="Pos.Business\**" />
+    <Compile Remove="Pos.Controllers\**" />
+    <Compile Remove="Pos.Data\**" />
+    <Compile Remove="Pos.Tests\**" />
+    <Content Remove="Pos.Business\**" />
+    <Content Remove="Pos.Controllers\**" />
+    <Content Remove="Pos.Data\**" />
+    <Content Remove="Pos.Tests\**" />
+    <EmbeddedResource Remove="Pos.Business\**" />
+    <EmbeddedResource Remove="Pos.Controllers\**" />
+    <EmbeddedResource Remove="Pos.Data\**" />
+    <EmbeddedResource Remove="Pos.Tests\**" />
+    <None Remove="Pos.Business\**" />
+    <None Remove="Pos.Controllers\**" />
+    <None Remove="Pos.Data\**" />
+    <None Remove="Pos.Tests\**" />
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Pos.Tests\" />
-    <Folder Include="Pos.Controllers\" />
-    <Folder Include="Pos.Business\" />
-    <Folder Include="Pos.Data\" />
-    <Folder Include="Pos.Domain\" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.Negotiate" Version="10.0.14" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
   </ItemGroup>
 
 </Project>
